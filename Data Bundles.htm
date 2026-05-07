@@ -1,0 +1,222 @@
+
+<html lang="en">
+<head>
+
+<title>Zim Mobile Data Bundles - 2026</title>
+<style>
+body {
+background: #0d0d0d;
+color: #ffffff;
+font-family: 'Segoe UI', Arial, sans-serif;
+margin: 0;
+padding: 20px;
+}
+.container {
+max-width: 900px;
+margin: 0 auto;
+}
+h1 {
+background: linear-gradient(to right, #FF3CAC, #784BA0, #2B86C5, #00C9FF);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+text-align: center;
+font-size: 32px;
+margin-bottom: 10px;
+}
+.subtitle {
+text-align: center;
+color: #888;
+margin-bottom: 30px;
+font-size: 14px;
+}
+.filter-buttons {
+display: flex;
+justify-content: center;
+gap: 10px;
+margin-bottom: 25px;
+flex-wrap: wrap;
+}
+button {
+padding: 10px 20px;
+border: none;
+border-radius: 8px;
+background: #1a1a1a;
+color: #ffffff;
+cursor: pointer;
+transition: all 0.3s;
+font-weight: 600;
+border: 2px solid #333;
+}
+button.active, button:hover {
+background: linear-gradient(to right, #FF3CAC, #00C9FF);
+border-color: transparent;
+transform: scale(1.05);
+}
+table {
+width: 100%;
+border-collapse: collapse;
+background: #1a1a1a;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 0 25px rgba(0, 201, 255, 0.15);
+}
+th {
+background: #2a2a2a;
+padding: 15px;
+text-align: left;
+font-weight: 600;
+color: #00C9FF;
+}
+td {
+padding: 15px;
+border-bottom: 1px solid #2a2a2a;
+}
+tr:hover {
+background: #222;
+}
+.price {
+color: #00C9FF;
+font-weight: bold;
+font-size: 18px;
+}
+.ussd {
+background: #2a2a2a;
+padding: 5px 10px;
+border-radius: 5px;
+font-family: monospace;
+color: #FF3CAC;
+font-size: 13px;
+}
+.network-tag {
+padding: 5px 12px;
+border-radius: 20px;
+font-size: 12px;
+font-weight: bold;
+display: inline-block;
+}
+.econet { background:  #0066CB; color: #000; }
+.netone { background:  #FFA500;color: #fff; }
+.telecel { background: #E10600; color: #fff; }
+footer {
+text-align: center;
+margin-top: 40px;
+color: #555;
+font-size: 12px;
+}
+@media (max-width: 600px) {
+table, th, td { font-size: 13px; }
+th, td { padding: 10px 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Zim Data Bundles 2026</h1>
+<p class="subtitle">Compare Econet, NetOne & Telecel bundles. Last updated: May 2026</p>
+<div class="filter-buttons">
+<button class="active" onclick="filterNetwork('all')">All Networks</button>
+<button onclick="filterNetwork('econet')">Econet</button>
+<button onclick="filterNetwork('netone')">NetOne</button>
+<button onclick="filterNetwork('telecel')">Telecel</button>
+</div>
+<table id="bundlesTable">
+<thead>
+<tr>
+<th>Network</th>
+<th>Bundle</th>
+<th>Price (USD)</th>
+<th>Validity</th>
+<th>USSD Code</th>
+</tr>
+</thead>
+<tbody>
+
+
+<tr data-network="econet">
+<td><span class="network-tag econet">Econet</span></td>
+<td>10GB Monthly</td>
+<td class="price">$13</td>
+<td>30 Days</td>
+<td><span class="ussd">*143#</span></td>
+</tr>
+<tr data-network="econet">
+<td><span class="network-tag econet">Econet</span></td>
+<td> 400MB + 15Mins Voice</td>
+<td class="price">$2.00</td>
+<td>7 Days</td>
+<td><span class="ussd">*143#</span></td>
+    <tr data-network="econet">
+<td><span class="network-tag econet">Econet</span></td>
+<td> 400MB Peak + 100MB O/Peak</td>
+<td class="price">$3.00</td>
+<td>7 Days</td>
+<td><span class="ussd">*143#</span></td>
+<tr data-network="econet">
+<td><span class="network-tag econet">Econet</span></td>
+<td> 800MB Peak + 224MB O/Peak</td>
+<td class="price">$4.00</td>
+<td>7 Days</td>
+<td><span class="ussd">*143#</span></td>
+<tr data-network="econet">
+<td><span class="network-tag econet">Econet</span></td>
+<td> 1GB + 8Mins Voice</td>
+<td class="price">$4.00</td>
+<td>7 Days</td>
+<td><span class="ussd">*143#</span></td>
+
+
+</tr>
+<tr data-network="netone">
+<td><span class="network-tag netone">NetOne</span></td>
+<td>10GB Monthly</td>
+<td class="price">$12</td>
+<td>30 Days</td>
+<td><span class="ussd">*379#</span></td>
+</tr>
+<tr data-network="netone">
+<td><span class="network-tag netone">NetOne</span></td>
+<td>5GB Monthly</td>
+<td class="price">$7</td>
+<td>30Days</td>
+<td><span class="ussd">*379#</span></td>
+</tr>
+<tr data-network="telecel">
+<td><span class="network-tag telecel">Telecel</span></td>
+<td>1GB Daily</td>
+<td class="price">$1.30</td>
+<td>24 Hours</td>
+<td><span class="ussd">*480#</span></td>
+</tr>
+<tr data-network="telecel">
+<td><span class="network-tag telecel">Telecel</span></td>
+<td>5GB Weekly</td>
+<td class="price">$4.80</td>
+<td>7 Days</td>
+<td><span class="ussd">*480#</span></td>
+</tr>
+</tbody>
+</table>
+<footer>
+Prices are indicative and may change. Always confirm with your network provider before buying.
+</footer>
+</div>
+<script>
+function filterNetwork(network) {
+const rows = document.querySelectorAll('#bundlesTable tbody tr');
+const buttons = document.querySelectorAll('.filter-buttons button');
+// Update active button
+buttons.forEach(btn => btn.classList.remove('active'));
+event.target.classList.add('active');
+// Show/hide rows
+rows.forEach(row => {
+if (network === 'all' || row.dataset.network === network) {
+row.style.display = '';
+} else {
+row.style.display = 'none';
+}
+});
+}
+</script>
+</body>
+</html>
